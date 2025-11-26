@@ -1,0 +1,7 @@
+Input file: marketing_campaign - Copy.xlsx
+Rows processed: 2240
+Target column: MntTotal
+Features used: ['Age', 'income', 'Kidhome', 'Teenhome', 'recency', 'NumDealsPurchases', 'NumWebPurchases', 'NumStorePurchases', 'NumWebVisitsMonth', 'TenureDays']
+MAE: 138.05
+RMSE: 231.22
+Top 10 customers predicted share: 1.53%
